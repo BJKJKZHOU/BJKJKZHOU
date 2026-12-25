@@ -5,76 +5,73 @@
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
 <text x="82" y="42" fill="#f0f6fc" font-size="23" font-weight="650">Zhou Heng&apos;s Development Market</text>
 <text x="82" y="70" fill="#8b949e" font-size="13">90D · weekly candles · activity index</text>
-<text x="82" y="101" fill="#f0f6fc" font-size="25" font-weight="650">0.0</text>
+<text x="82" y="101" fill="#f0f6fc" font-size="25" font-weight="650">30.4</text>
 <text x="158" y="101" fill="#3fb950" font-size="14" font-weight="600">NEW</text>
 <text x="1218" y="42" fill="#8b949e" font-size="12" text-anchor="end">7D 0 commits · 0/7 active days</text>
 <text x="1218" y="66" fill="#8b949e" font-size="12" text-anchor="end">Breadth 0 · Focus 0%</text>
 <line x1="82" y1="342.0" x2="1218" y2="342.0" stroke="#21262d" stroke-width="1"/>
 <text x="1230" y="346.0" fill="#8b949e" font-size="11">0</text>
 <line x1="82" y1="269.3" x2="1218" y2="269.3" stroke="#21262d" stroke-width="1"/>
-<text x="1230" y="273.3" fill="#8b949e" font-size="11">50</text>
+<text x="1230" y="273.3" fill="#8b949e" font-size="11">33</text>
 <line x1="82" y1="196.7" x2="1218" y2="196.7" stroke="#21262d" stroke-width="1"/>
-<text x="1230" y="200.7" fill="#8b949e" font-size="11">100</text>
+<text x="1230" y="200.7" fill="#8b949e" font-size="11">67</text>
 <line x1="82" y1="124.0" x2="1218" y2="124.0" stroke="#21262d" stroke-width="1"/>
-<text x="1230" y="128.0" fill="#8b949e" font-size="11">150</text>
-<polyline points="203.7,251.3 284.9,289.7 366.0,241.1 447.1,275.7 528.3,324.3 609.4,342.0 690.6,342.0 771.7,342.0 852.9,342.0 934.0,342.0 1015.1,342.0 1096.3,342.0 1177.4,342.0" fill="none" stroke="#d29922" stroke-width="2.0" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="366.0,246.2 447.1,282.7 528.3,282.7 609.4,308.9 690.6,333.2 771.7,342.0 852.9,342.0 934.0,342.0 1015.1,342.0 1096.3,342.0 1177.4,342.0" fill="none" stroke="#58a6ff" stroke-width="2.0" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="82" y="116" fill="#d29922" font-size="11" font-weight="600">MA2 0.0</text>
-<text x="150" y="116" fill="#58a6ff" font-size="11" font-weight="600">MA4 0.0</text>
-<line x1="82" y1="342.0" x2="1218" y2="342.0" stroke="#3fb950" stroke-width="1" stroke-dasharray="5 5" stroke-opacity="0.55"/>
-<rect x="1226" y="320.0" width="48" height="20" rx="3" fill="#3fb950"/>
-<text x="1250.0" y="334.0" fill="#ffffff" font-size="10" text-anchor="middle">0.0</text>
-<line x1="122.6" y1="160.7" x2="122.6" y2="160.7" stroke="#3fb950" stroke-width="2"/>
-<rect x="110.6" y="160.7" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-09-21 · O 124.8 H 124.8 L 124.8 C 124.8 · 0 commits</title></rect>
-<rect x="110.6" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
-<text x="122.6" y="433" fill="#8b949e" font-size="11" text-anchor="middle">Sep 21</text>
-<line x1="203.7" y1="342.0" x2="203.7" y2="342.0" stroke="#3fb950" stroke-width="2"/>
-<rect x="191.7" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-09-28 · O 0.0 H 0.0 L 0.0 C 0.0 · 9 commits</title></rect>
-<rect x="191.7" y="398.9" width="24.0" height="12.2" fill="#3fb950" opacity="0.55"/>
-<line x1="284.9" y1="237.5" x2="284.9" y2="342.0" stroke="#3fb950" stroke-width="2"/>
-<rect x="272.9" y="237.5" width="24.0" height="104.5" fill="#3fb950" rx="1"><title>2026-10-05 · O 0.0 H 71.9 L 0.0 C 71.9 · 40 commits</title></rect>
-<rect x="272.9" y="357.0" width="24.0" height="54.0" fill="#3fb950" opacity="0.55"/>
-<text x="284.9" y="433" fill="#8b949e" font-size="11" text-anchor="middle">Oct 05</text>
-<line x1="366.0" y1="221.2" x2="366.0" y2="253.4" stroke="#f85149" stroke-width="2"/>
-<rect x="354.0" y="227.7" width="24.0" height="17.1" fill="#f85149" rx="1"><title>2026-10-12 · O 78.6 H 83.1 L 60.9 C 66.9 · 35 commits</title></rect>
-<rect x="354.0" y="363.8" width="24.0" height="47.2" fill="#f85149" opacity="0.55"/>
-<line x1="447.1" y1="250.0" x2="447.1" y2="306.7" stroke="#f85149" stroke-width="2"/>
-<rect x="435.1" y="258.1" width="24.0" height="48.6" fill="#f85149" rx="1"><title>2026-10-19 · O 57.7 H 63.3 L 24.3 C 24.3 · 18 commits</title></rect>
-<rect x="435.1" y="386.7" width="24.0" height="24.3" fill="#f85149" opacity="0.55"/>
-<line x1="528.3" y1="299.3" x2="528.3" y2="342.0" stroke="#f85149" stroke-width="2"/>
-<rect x="516.3" y="299.3" width="24.0" height="42.7" fill="#f85149" rx="1"><title>2026-10-26 · O 29.4 H 29.4 L 0.0 C 0.0 · 5 commits</title></rect>
-<rect x="516.3" y="404.2" width="24.0" height="6.8" fill="#f85149" opacity="0.55"/>
-<line x1="609.4" y1="342.0" x2="609.4" y2="342.0" stroke="#3fb950" stroke-width="2"/>
-<rect x="597.4" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-11-02 · O 0.0 H 0.0 L 0.0 C 0.0 · 3 commits</title></rect>
-<rect x="597.4" y="406.9" width="24.0" height="4.0" fill="#3fb950" opacity="0.55"/>
-<text x="609.4" y="433" fill="#8b949e" font-size="11" text-anchor="middle">Nov 02</text>
-<line x1="690.6" y1="342.0" x2="690.6" y2="342.0" stroke="#3fb950" stroke-width="2"/>
-<rect x="678.6" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-11-09 · O 0.0 H 0.0 L 0.0 C 0.0 · 3 commits</title></rect>
-<rect x="678.6" y="406.9" width="24.0" height="4.0" fill="#3fb950" opacity="0.55"/>
-<line x1="771.7" y1="342.0" x2="771.7" y2="342.0" stroke="#3fb950" stroke-width="2"/>
-<rect x="759.7" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-11-16 · O 0.0 H 0.0 L 0.0 C 0.0 · 0 commits</title></rect>
-<rect x="759.7" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
-<line x1="852.9" y1="342.0" x2="852.9" y2="342.0" stroke="#3fb950" stroke-width="2"/>
-<rect x="840.9" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-11-23 · O 0.0 H 0.0 L 0.0 C 0.0 · 0 commits</title></rect>
-<rect x="840.9" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
-<line x1="934.0" y1="342.0" x2="934.0" y2="342.0" stroke="#3fb950" stroke-width="2"/>
-<rect x="922.0" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-11-30 · O 0.0 H 0.0 L 0.0 C 0.0 · 0 commits</title></rect>
-<rect x="922.0" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
-<line x1="1015.1" y1="342.0" x2="1015.1" y2="342.0" stroke="#3fb950" stroke-width="2"/>
-<rect x="1003.1" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-12-07 · O 0.0 H 0.0 L 0.0 C 0.0 · 0 commits</title></rect>
-<rect x="1003.1" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
-<text x="1015.1" y="433" fill="#8b949e" font-size="11" text-anchor="middle">Dec 07</text>
-<line x1="1096.3" y1="342.0" x2="1096.3" y2="342.0" stroke="#3fb950" stroke-width="2"/>
-<rect x="1084.3" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-12-14 · O 0.0 H 0.0 L 0.0 C 0.0 · 0 commits</title></rect>
-<rect x="1084.3" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
-<line x1="1177.4" y1="342.0" x2="1177.4" y2="342.0" stroke="#3fb950" stroke-width="2"/>
-<rect x="1165.4" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-12-21 · O 0.0 H 0.0 L 0.0 C 0.0 · 0 commits</title></rect>
-<rect x="1165.4" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
+<text x="1230" y="128.0" fill="#8b949e" font-size="11">100</text>
+<polyline points="213.1,263.6 300.5,190.7 387.8,242.6 475.2,315.5 562.6,342.0 650.0,342.0 737.4,342.0 824.8,342.0 912.2,342.0 999.5,342.0 1086.9,342.0 1174.3,308.9" fill="none" stroke="#d29922" stroke-width="2.0" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="387.8,253.1 475.2,253.1 562.6,292.3 650.0,328.7 737.4,342.0 824.8,342.0 912.2,342.0 999.5,342.0 1086.9,342.0 1174.3,325.4" fill="none" stroke="#58a6ff" stroke-width="2.0" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82" y="116" fill="#d29922" font-size="11" font-weight="600">MA2 15.2</text>
+<text x="150" y="116" fill="#58a6ff" font-size="11" font-weight="600">MA4 7.6</text>
+<line x1="82" y1="275.8" x2="1218" y2="275.8" stroke="#3fb950" stroke-width="1" stroke-dasharray="5 5" stroke-opacity="0.55"/>
+<rect x="1226" y="265.8" width="48" height="20" rx="3" fill="#3fb950"/>
+<text x="1250.0" y="279.8" fill="#ffffff" font-size="10" text-anchor="middle">30.4</text>
+<line x1="125.7" y1="342.0" x2="125.7" y2="342.0" stroke="#3fb950" stroke-width="2"/>
+<rect x="113.7" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-09-28 · O 0.0 H 0.0 L 0.0 C 0.0 · 9 commits</title></rect>
+<rect x="113.7" y="398.9" width="24.0" height="12.2" fill="#3fb950" opacity="0.55"/>
+<text x="125.7" y="433" fill="#8b949e" font-size="11" text-anchor="middle">Sep 28</text>
+<line x1="213.1" y1="185.2" x2="213.1" y2="342.0" stroke="#3fb950" stroke-width="2"/>
+<rect x="201.1" y="185.2" width="24.0" height="156.8" fill="#3fb950" rx="1"><title>2026-10-05 · O 0.0 H 71.9 L 0.0 C 71.9 · 40 commits</title></rect>
+<rect x="201.1" y="357.0" width="24.0" height="54.0" fill="#3fb950" opacity="0.55"/>
+<text x="213.1" y="433" fill="#8b949e" font-size="11" text-anchor="middle">Oct 05</text>
+<line x1="300.5" y1="160.8" x2="300.5" y2="209.2" stroke="#f85149" stroke-width="2"/>
+<rect x="288.5" y="170.5" width="24.0" height="25.7" fill="#f85149" rx="1"><title>2026-10-12 · O 78.6 H 83.1 L 60.9 C 66.9 · 35 commits</title></rect>
+<rect x="288.5" y="363.8" width="24.0" height="47.2" fill="#f85149" opacity="0.55"/>
+<line x1="387.8" y1="204.0" x2="387.8" y2="289.0" stroke="#f85149" stroke-width="2"/>
+<rect x="375.8" y="216.2" width="24.0" height="72.8" fill="#f85149" rx="1"><title>2026-10-19 · O 57.7 H 63.3 L 24.3 C 24.3 · 18 commits</title></rect>
+<rect x="375.8" y="386.7" width="24.0" height="24.3" fill="#f85149" opacity="0.55"/>
+<line x1="475.2" y1="278.0" x2="475.2" y2="342.0" stroke="#f85149" stroke-width="2"/>
+<rect x="463.2" y="278.0" width="24.0" height="64.0" fill="#f85149" rx="1"><title>2026-10-26 · O 29.4 H 29.4 L 0.0 C 0.0 · 5 commits</title></rect>
+<rect x="463.2" y="404.2" width="24.0" height="6.8" fill="#f85149" opacity="0.55"/>
+<line x1="562.6" y1="342.0" x2="562.6" y2="342.0" stroke="#3fb950" stroke-width="2"/>
+<rect x="550.6" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-11-02 · O 0.0 H 0.0 L 0.0 C 0.0 · 3 commits</title></rect>
+<rect x="550.6" y="406.9" width="24.0" height="4.0" fill="#3fb950" opacity="0.55"/>
+<text x="562.6" y="433" fill="#8b949e" font-size="11" text-anchor="middle">Nov 02</text>
+<line x1="650.0" y1="342.0" x2="650.0" y2="342.0" stroke="#3fb950" stroke-width="2"/>
+<rect x="638.0" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-11-09 · O 0.0 H 0.0 L 0.0 C 0.0 · 3 commits</title></rect>
+<rect x="638.0" y="406.9" width="24.0" height="4.0" fill="#3fb950" opacity="0.55"/>
+<line x1="737.4" y1="342.0" x2="737.4" y2="342.0" stroke="#3fb950" stroke-width="2"/>
+<rect x="725.4" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-11-16 · O 0.0 H 0.0 L 0.0 C 0.0 · 0 commits</title></rect>
+<rect x="725.4" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
+<line x1="824.8" y1="342.0" x2="824.8" y2="342.0" stroke="#3fb950" stroke-width="2"/>
+<rect x="812.8" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-11-23 · O 0.0 H 0.0 L 0.0 C 0.0 · 0 commits</title></rect>
+<rect x="812.8" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
+<line x1="912.2" y1="342.0" x2="912.2" y2="342.0" stroke="#3fb950" stroke-width="2"/>
+<rect x="900.2" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-11-30 · O 0.0 H 0.0 L 0.0 C 0.0 · 0 commits</title></rect>
+<rect x="900.2" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
+<line x1="999.5" y1="342.0" x2="999.5" y2="342.0" stroke="#3fb950" stroke-width="2"/>
+<rect x="987.5" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-12-07 · O 0.0 H 0.0 L 0.0 C 0.0 · 0 commits</title></rect>
+<rect x="987.5" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
+<text x="999.5" y="433" fill="#8b949e" font-size="11" text-anchor="middle">Dec 07</text>
+<line x1="1086.9" y1="342.0" x2="1086.9" y2="342.0" stroke="#3fb950" stroke-width="2"/>
+<rect x="1074.9" y="342.0" width="24.0" height="3.0" fill="#3fb950" rx="1"><title>2026-12-14 · O 0.0 H 0.0 L 0.0 C 0.0 · 0 commits</title></rect>
+<rect x="1074.9" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
+<line x1="1174.3" y1="275.8" x2="1174.3" y2="342.0" stroke="#3fb950" stroke-width="2"/>
+<rect x="1162.3" y="275.8" width="24.0" height="66.2" fill="#3fb950" rx="1"><title>2026-12-21 · O 0.0 H 30.4 L 0.0 C 30.4 · 0 commits</title></rect>
+<rect x="1162.3" y="411.0" width="24.0" height="1.0" fill="#3fb950" opacity="0.55"/>
 <text x="82" y="349" fill="#6e7681" font-size="10">VOLUME</text>
 <text x="82" y="462" fill="#8b949e" font-size="12" font-weight="600">WATCHLIST</text>
 <text x="735" y="462" fill="#8b949e" font-size="11" text-anchor="end">31D COMMITS</text>
 <text x="865" y="462" fill="#8b949e" font-size="11" text-anchor="end">7D CHANGE</text>
 <text x="82" y="530" fill="#6e7681" font-size="10">Index 100 = recent 7D matches prior 56D weekly baseline · log scale · Excludes BJKJKZHOU/BJKJKZHOU</text>
-<text x="1218" y="530" fill="#6e7681" font-size="10" text-anchor="end">Updated 2026-12-25 05:22 CST</text>
+<text x="1218" y="530" fill="#6e7681" font-size="10" text-anchor="end">Updated 2026-12-26 05:25 CST</text>
 </g>
 </svg>
